@@ -5,3 +5,8 @@ The framework is written in Swift with OBJ-C elements based on the market maturi
 ## Schema of event bus internal communication
 ![](https://i.imgsafe.org/95b1bc4.png)
 
+## Reactive Observers inside the framework diagram
+
+![](https://i.imgsafe.org/40e0265.png)
+
+
