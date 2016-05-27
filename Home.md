@@ -29,7 +29,6 @@ every object that is subscribed to an event should implement the following metho
 
 `func consumeMessage(notif:NSNotification){
         let msg:Message = notif.userInfo?["message"] as! Message
-        
         switch (msg.routingKey)
         {
         case "internal.apiresponse":
