@@ -9,4 +9,11 @@ The framework is written in Swift with OBJ-C elements based on the market maturi
 
 ![](https://i.imgsafe.org/40e0265.png)
 
+**Example of using event bus**
+SWIFT
+import mobilefwsdk
 
+to send message to a bus:
+`let msg: Message = Message(routKey: "internal.apiresponse")
+            msg.params = ["api":api, "data":responseObject]
+            msg.passthruAPI = passThruAPI`
